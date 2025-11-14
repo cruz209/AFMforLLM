@@ -66,7 +66,7 @@ setx OPENAI_API_KEY "sk-..."
 ### 3. Run the interactive chatbot
 
 ```bash
-python examples/chat_llm.py
+python chat_llm.py
 ```
 
 You should see:
