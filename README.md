@@ -112,7 +112,7 @@ items_stubbed: 0
 ## 📜 License
 
 Released under the **Apache 2.0 License** — free for commercial and research use.
-
+(https://arxiv.org/abs/2511.12712) Now a paper as of 11/16/2025
 ---
 
 ⚡ **TL;DR:** AFM lets you talk to LLMs without wasting tokens — by remembering what matters, compressing what doesn’t, and stubbing the rest.
