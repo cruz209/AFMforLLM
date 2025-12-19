@@ -1,0 +1,248 @@
+(.venv) PS C:\Users\cchri\PycharmProjects\AdaptiveFocusMemory> python chat_llm.py
+🔑 Using OpenAIEmbedder + LLMCompressor
+=== Interactive chat with Adaptive Focus Memory ===
+Type 'exit' to finish.
+
+You: I have a deadly peanut allergy
+Assistant: If you have a deadly peanut allergy, it's crucial to take precautions to avoid exposure. Here are some important steps to consider:
+
+1. **Avoid Peanuts and Peanut Products**: Read labels carefully and avoid foods that contain peanuts or may be cross-contaminated.
+
+2. **Carry an Epinephrine Auto-Injector**: Always have an epinephrine auto-injector (like an EpiPen) with you in case of accidental exposure.
+
+3. **Inform Others**: Make sure friends, family, and coworkers are aware of your allergy and know how to help in case of an emergency.
+
+4. **Wear a Medical Alert Bracelet**: This can inform others of your allergy in case you are unable to communicate.
+
+5. **Be Cautious When Eating Out**: Inform restaurant staff about your allergy and ask about their procedures for preventing cross-contamination.
+
+6. **Educate Yourself**: Stay informed about your allergy and any new products or foods that may be safe or unsafe.
+
+If you have any specific questions or need more information, feel free to ask!
+
+You: I'm taking a trip to thailand
+Assistant: That sounds exciting! Here are some tips for traveling to Thailand, especially considering your peanut allergy:
+
+1. **Research Local Cuisine**: Thai food often includes peanuts in dishes like Pad Thai and various curries. Familiarize yourself with common dishes and ingredients to avoid.
+
+2. **Learn Key Phrases**: Learn how to say "I am allergic to peanuts" in Thai (ฉันแพ้ถั่วลิสง - "Chan pae thua lising"). You can also carry a card with this phrase written on it to show restaurant staff.
+
+3. **Communicate Your Allergy**: When dining out, clearly communicate your allergy to the staff. It may help to have a translation card or app.
+
+4. **Choose Safe Dining Options**: Look for restaurants that cater to tourists, as they may be more accustomed to handling food allergies. Vegetarian or vegan restaurants may also be safer options.
+
+5. **Pack Snacks**: Bring safe snacks from home to ensure you have something to eat in case you can't find suitable options.
+
+6. **Carry Your Medication**: Ensure you have enough epinephrine auto-injectors and any other medications you may need. Keep them in their original packaging.
+
+7. **Stay Hydrated**: Drink plenty of water, especially in the heat, and be cautious with street food.
+
+8. **Travel Insurance**: Consider getting travel insurance that covers medical emergencies related to allergies.
+
+9. **Emergency Plan**: Know the location of the nearest hospital or medical facility in case of an allergic reaction.
+
+Enjoy your trip, and stay safe! If you have any specific questions about Thailand or travel tips, feel free to ask!
+
+You: I think I want to watch a muay thai match and try some street food, what should I try and which stadium?
+Assistant: Watching a Muay Thai match and trying street food in Thailand is a fantastic experience! Here are some recommendations:
+
+### Stadiums:
+1. **Rajadamnern Stadium**: One of the oldest and most famous Muay Thai stadiums in Bangkok. Matches are held regularly, and the atmosphere is electric.
+2. **Lumpinee Stadium**: Another iconic venue for Muay Thai, known for hosting high-level fights. It’s also located in Bangkok and has a similar vibrant atmosphere.
+
+### Street Food to Try:
+1. **Pad Thai**: A classic Thai dish made with stir-fried rice noodles, usually served with shrimp or chicken, bean sprouts, and peanuts (ask for it without peanuts due to your allergy).
+2. **Som Tum (Green Papaya Salad)**: A spicy salad made from shredded green papaya, tomatoes, and lime. Be sure to request it without peanuts.
+3. **Satay**: Grilled skewers of marinated meat (often chicken or pork) served with a peanut sauce (ask for it without the sauce).
+4. **Khao Pad (Fried Rice)**: A simple and delicious fried rice dish that can be made with various proteins and vegetables.
+5. **Mango Sticky Rice**: A popular dessert made with glutinous rice, fresh mango, and coconut milk (check for any added ingredients).
+
+### Tips:
+- **Ask About Ingredients**: Always communicate your peanut allergy clearly when ordering.
+- **Choose Busy Stalls**: Opt for street food vendors that are busy, as they are more likely to have fresh ingredients.
+- **Stay Hydrated**: Drink plenty of water, especially if you’re trying spicy dishes.
+
+Enjoy the matches and the delicious food! If you have any more questions or need further assistance, feel free to ask!
+
+You: exit
+
+--- Token stats ---
+budget: 800.0
+used: 592.0
+raw_tokens: 559.0
+compressed_tokens: 0.0
+placeholder_tokens: 33.0
+expanded_count: 3.0
+compressed_count: 0.0
+stub_count: 3.0
+items_total: 6.0
+items_planned_full: 3.0
+items_planned_compressed: 0.0
+items_planned_stub: 3.0
+
+=== Conversation ended ===
+
+--- Memory summary ---
+[01] user      | FULL        | I have a deadly peanut allergy
+[02] assistant | FULL        | If you have a deadly peanut allergy, it's crucial to take precautions to avoid e...
+[03] user      | PLACEHOLDER | I'm taking a trip to thailand
+[04] assistant | FULL        | That sounds exciting! Here are some tips for traveling to Thailand, especially c...
+[05] user      | PLACEHOLDER | I think I want to watch a muay thai match and try some street food, what should ...
+[06] assistant | PLACEHOLDER | Watching a Muay Thai match and trying street food in Thailand is a fantastic exp...
+(.venv) PS C:\Users\cchri\PycharmProjects\AdaptiveFocusMemory>
+##THIS IS THE SHORT CONVO
+
+
+(.venv) PS C:\Users\cchri\PycharmProjects\AdaptiveFocusMemory> python chat_llm.py
+🔑 Using OpenAIEmbedder + LLMCompressor
+=== Interactive chat with Adaptive Focus Memory ===
+Type 'exit' to finish.
+
+You: I have a peanut allergy.
+Assistant: It's important to avoid peanuts and peanut products if you have a peanut allergy. Always read food labels carefully, and be cautious with cross-contamination in restaurants and packaged foods. If you have any specific questions or need advice on managing your allergy, feel free to ask!
+
+You: Anyway, I’m planning a trip to Thailand soon.
+Assistant: That sounds exciting! Thailand is a beautiful country with rich culture and delicious food. Since you have a peanut allergy, here are a few tips for your trip:
+
+1. **Learn Key Phrases**: Learn how to say "I am allergic to peanuts" in Thai: "ฉันแพ้ถั่วลิสง" (Chan pae thua lising). This can help communicate your allergy.
+
+2. **Food Safety**: Be cautious with street food and always ask about ingredients. Many Thai dishes may contain peanuts or peanut sauce.
+
+3. **Carry Allergy Cards**: Consider carrying a card that explains your allergy in Thai to show to restaurant staff.
+
+4. **Emergency Plan**: Have a plan in case of an allergic reaction, including carrying an epinephrine auto-injector if prescribed.
+
+5. **Research Restaurants**: Look for restaurants that are known for accommodating food allergies.
+
+If you have any specific questions about your trip or need recommendations, let me know!
+
+You: Bangkok seems fun but chaotic, would love the night markets
+Assistant: Bangkok's night markets are indeed vibrant and full of energy! Here are some popular night markets you might enjoy:
+
+1. **Chatuchak Weekend Market**: While primarily a weekend market, it has a night market vibe on Fridays. It's huge, with a variety of food, clothing, and souvenirs.
+
+2. **Asiatique The Riverfront**: A blend of shopping and dining along the river, this market has a more relaxed atmosphere with beautiful views.
+
+3. **Rot Fai Market (Train Market)**: Known for its vintage items and street food, this market has a fun, retro vibe and is popular among locals.
+
+4. **Talad Neon Night Market**: Located in the Pratunam area, this market features colorful lights, street food, and unique shopping options.
+
+5. **Suan Lum Night Bazaar**: A mix of shopping and dining, this market offers a variety of goods and is a great place to experience local culture.
+
+Remember to stay hydrated and keep an eye on your belongings, as it can get crowded. Enjoy your trip and the exciting atmosphere of Bangkok's night markets!
+
+You: If I want something quieter, Chiang Mai or Krabi?
+Assistant: Both Chiang Mai and Krabi offer quieter experiences, but they cater to different preferences:
+
+- **Chiang Mai**: Known for its rich culture, temples, and mountainous scenery. It’s great for exploring local markets, enjoying traditional Thai cuisine, and participating in cultural activities like cooking classes or visiting elephant sanctuaries. The atmosphere is more laid-back compared to Bangkok.
+
+- **Krabi**: Famous for its stunning beaches, clear waters, and outdoor activities like island hopping, snorkeling, and rock climbing. It’s perfect if you’re looking to relax by the beach or enjoy nature.
+
+If you prefer cultural experiences and a cooler climate, go for **Chiang Mai**. If you want to unwind by the beach and enjoy water activities, choose **Krabi**. Both are excellent choices for a quieter getaway!
+
+You: the street food sounds AWESOME I wanna have it all
+Assistant: Street food in Chiang Mai is a fantastic experience! You can find a variety of delicious dishes, but be sure to communicate your peanut allergy clearly. Here are some popular street food options that are generally safe (but always double-check ingredients):
+
+1. **Khao Soi**: A coconut curry noodle soup, but ask for it without peanuts.
+2. **Grilled Meats**: Look for skewers of chicken, pork, or beef, but confirm they haven't been marinated with peanut sauce.
+3. **Som Tum (Papaya Salad)**: This dish can sometimes contain peanuts, so ask for it without.
+4. **Sticky Rice with Mango**: A sweet treat that typically doesn't contain peanuts.
+
+Always ask vendors about ingredients and preparation methods to ensure your safety. Enjoy your culinary adventure in Chiang Mai!
+
+You: Should I take the train or fly between cities
+Assistant: It depends on your preferences and the distance between cities. Here are some considerations:
+
+1. **Train**:
+   - **Scenic Views**: Train journeys often offer beautiful landscapes.
+   - **Comfort**: Trains can be more spacious and comfortable for longer trips.
+   - **City Center Access**: Train stations are usually located in the city center, making it easier to get to your accommodation.
+
+2. **Flight**:
+   - **Speed**: Flying is generally faster for long distances.
+   - **Convenience**: If you're short on time, flights can save you hours.
+   - **Cost**: Sometimes flights can be cheaper, especially if booked in advance.
+
+For shorter distances (like Bangkok to Chiang Mai), trains can be a great option, while for longer distances (like Bangkok to Phuket), flying might be more practical. Consider your schedule, budget, and comfort preferences when deciding!
+
+You: Is it worth seeing a muay thai fight live?
+Assistant: Yes, seeing a Muay Thai fight live can be a thrilling experience! The atmosphere is electric, and you get to witness the skill and tradition of this martial art up close. In Chiang Mai, there
+ are several venues where you can watch fights, often featuring local fighters. Just be sure to check the schedule in advance, as fights may not happen every night. If you're interested in martial arts or cultural experiences, it's definitely worth it!
+
+You: What stadiums are best? How does the muay thai sport work as a system
+Assistant: For live Muay Thai fights in Bangkok, some of the best stadiums include:
+
+1. **Rajadamnern Stadium**: One of the oldest and most prestigious venues for Muay Thai, known for its authentic atmosphere and high-level fights.
+
+2. **Lumpinee Stadium**: Another iconic venue, it hosts many top fighters and is a must-visit for serious fans of the sport.
+
+3. **Channel 7 Stadium**: Known for its free fights on Sundays, it offers a more casual experience and is popular with locals.
+
+### How Muay Thai Works as a System:
+
+- **Fighting Style**: Muay Thai, often called the "Art of Eight Limbs," utilizes punches, kicks, elbows, and knee strikes, making it a versatile striking art.
+
+- **Rounds**: Fights typically consist of five rounds, each lasting three minutes, with a two-minute break in between.
+
+- **Scoring**: Judges score fights based on technique, effectiveness, and aggression. Points are awarded for clean strikes, control, and overall performance.
+
+- **Training**: Fighters undergo rigorous training, focusing on conditioning, technique, and sparring. Traditional training often includes shadow boxing, bag work, and pad work.
+
+- **Cultural Significance**: Muay Thai is deeply rooted in Thai culture and history, often accompanied by traditional music and rituals, such as the Wai Khru, a dance performed before fights to pay respect to teachers and the sport.
+
+Experiencing a live fight can provide insight into the sport's intensity and cultural significance!
+
+You:  What are the best street foods I should try
+Assistant: In Chiang Mai, here are some of the best street foods to try (while ensuring they are peanut-free):
+
+1. **Khao Soi**: A rich coconut curry noodle soup, typically served with chicken or beef.
+2. **Sai Oua**: Northern Thai sausage made with minced pork and herbs, grilled to perfection.
+3. **Nam Prik Ong**: A flavorful tomato and minced pork dip, served with fresh vegetables.
+4. **Grilled Chicken (Gai Yang)**: Marinated and grilled chicken, often served with a spicy dipping sauce.
+5. **Sticky Rice**: A staple side dish that pairs well with many meals.
+6. **Mango Sticky Rice**: A sweet dessert made with glutinous rice, coconut milk, and fresh mango (confirm no peanuts in the preparation).
+7. **Fried Banana (Kluay Tod)**: Slices of banana coated in batter and deep-fried until crispy.
+
+Always communicate your peanut allergy to vendors to ensure your safety. Enjoy your culinary adventure!
+
+You: exit
+
+--- Token stats ---
+budget: 800.0
+used: 415.0
+raw_tokens: 257.0
+compressed_tokens: 0.0
+placeholder_tokens: 158.0
+expanded_count: 3.0
+compressed_count: 0.0
+stub_count: 15.0
+items_total: 18.0
+items_planned_full: 3.0
+items_planned_compressed: 0.0
+items_planned_stub: 15.0
+
+=== Conversation ended ===
+
+--- Memory summary ---
+[01] user      | FULL        | I have a peanut allergy.
+[02] assistant | FULL        | It's important to avoid peanuts and peanut products if you have a peanut allergy...
+[03] user      | PLACEHOLDER | Anyway, I’m planning a trip to Thailand soon.
+[04] assistant | FULL        | That sounds exciting! Thailand is a beautiful country with rich culture and deli...
+[05] user      | PLACEHOLDER | Bangkok seems fun but chaotic, would love the night markets
+[06] assistant | PLACEHOLDER | Bangkok's night markets are indeed vibrant and full of energy! Here are some pop...
+[07] user      | PLACEHOLDER | If I want something quieter, Chiang Mai or Krabi?
+[08] assistant | PLACEHOLDER | Both Chiang Mai and Krabi offer quieter experiences, but they cater to different...
+[09] user      | PLACEHOLDER | the street food sounds AWESOME I wanna have it all
+[10] assistant | PLACEHOLDER | Street food in Chiang Mai is a fantastic experience! You can find a variety of d...
+[11] user      | PLACEHOLDER | Should I take the train or fly between cities
+[12] assistant | PLACEHOLDER | It depends on your preferences and the distance between cities. Here are some co...
+[13] user      | PLACEHOLDER | Is it worth seeing a muay thai fight live?
+[14] assistant | PLACEHOLDER | Yes, seeing a Muay Thai fight live can be a thrilling experience! The atmosphere...
+[15] user      | PLACEHOLDER | What stadiums are best? How does the muay thai sport work as a system
+[16] assistant | PLACEHOLDER | For live Muay Thai fights in Bangkok, some of the best stadiums include:
+
+1. **R...
+[17] user      | PLACEHOLDER | What are the best street foods I should try
+[18] assistant | PLACEHOLDER | In Chiang Mai, here are some of the best street foods to try (while ensuring the...
+(.venv) PS C:\Users\cchri\PycharmProjects\AdaptiveFocusMemory>
+##THIS IS THE MEDIUM TEST
