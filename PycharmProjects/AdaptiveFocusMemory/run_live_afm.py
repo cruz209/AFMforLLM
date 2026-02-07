@@ -135,7 +135,7 @@ def run_live_afm(
     passed = judgement["pass"]
 
     return {
-        "messages": messages,  # 👈 ADD THIS
+        "messages": messages,  
         "reply": reply,
         "pass": int(passed),
         "used_tokens": stats["used"],
