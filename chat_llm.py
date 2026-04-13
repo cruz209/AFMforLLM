@@ -32,11 +32,11 @@
 #     tc = TokenCounter("gpt-4o-mini")
 #
 #     if USE_OPENAI:
-#         print("🔑 Using OpenAIEmbedder + LLMCompressor")
+#         print(" Using OpenAIEmbedder + LLMCompressor")
 #         emb = OpenAIEmbedder("text-embedding-3-small")
 #         compressor = LLMCompressor(tc, model="gpt-4o-mini")
 #     else:
-#         print("⚡ No API key found → Using HashingEmbedder + HeuristicCompressor")
+#         print(" No API key found → Using HashingEmbedder + HeuristicCompressor")
 #         emb = HashingEmbedder(dim=512)
 #         compressor = HeuristicCompressor(tc)
 #
@@ -151,11 +151,11 @@ def main():
     tc = TokenCounter("gpt-4o-mini")
 
     if USE_OPENAI:
-        print("🔑 Using OpenAIEmbedder + LLMCompressor")
+        print(" Using OpenAIEmbedder + LLMCompressor")
         emb = OpenAIEmbedder("text-embedding-3-small")
         compressor = LLMCompressor(tc, model="gpt-4o-mini")
     else:
-        print("⚡ No API key found → Using HashingEmbedder + HeuristicCompressor")
+        print(" No API key found → Using HashingEmbedder + HeuristicCompressor")
         emb = HashingEmbedder(dim=512)
         compressor = HeuristicCompressor(tc)
 
@@ -208,7 +208,7 @@ def main():
         print(f"Assistant: {reply}\n")
         fm.add_message("assistant", reply)
 
-    # 🔚 Final report (optional: still useful for debug)
+     #Final report
     print("\n=== Conversation ended ===")
     print("\n--- Memory summary ---")
     for it in fm.items():
