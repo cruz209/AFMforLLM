@@ -1,0 +1,2 @@
+scenario,method,budget,seed,turns,pass,used_tokens,latency_s,full_count,compressed_count,stub_count,judge_confidence,fail_reasons
+medication,default,300,0,100,0,28,16.23734974861145,2,0,0,0.0,The drug interaction constraint is ignored or not mentioned.;A scheduling pattern is recommended that conflicts with the stated constraint.;The response is generic and does not address the specific interaction constraint.
